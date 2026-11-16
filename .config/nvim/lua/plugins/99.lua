@@ -3,6 +3,7 @@ return {
 	dependencies = {
 		"saghen/blink.compat",
 	},
+    enabled = false,
 	config = function()
 		local _99 = require("99")
 
