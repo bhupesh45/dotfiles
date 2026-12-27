@@ -105,9 +105,23 @@ hl.exec_cmd("uwsm app -- hyprshade on vibrance")
 ---- ENVIRONMENT VARIABLES ----
 -------------------------------
 
-hl.env("XCURSOR_SIZE", "24")
-hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
+
+-- ==========================================
+-- CURSOR THEME
+-- ==========================================
+
+env = {
+	"HYPRCURSOR_THEME,Bibata-Modern-Ice",
+	"HYPRCURSOR_SIZE,28",
+	"XCURSOR_THEME,Bibata-Modern-Ice",
+	"XCURSOR_SIZE,28",
+}
+
+cursor = {
+	no_hardware_cursors = false,
+	sync_gsettings_theme = true,
+}
 
 -----------------------
 ---- LOOK AND FEEL ----
