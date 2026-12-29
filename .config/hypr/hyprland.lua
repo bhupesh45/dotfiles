@@ -111,16 +111,14 @@ hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 -- CURSOR THEME
 -- ==========================================
 
-env = {
-	"HYPRCURSOR_THEME,Bibata-Modern-Ice",
-	"HYPRCURSOR_SIZE,28",
-	"XCURSOR_THEME,Bibata-Modern-Ice",
-	"XCURSOR_SIZE,28",
-}
+hl.env("HYPRCURSOR_THEME","Bibata-Modern-Ice")
+hl.env("HYPRCURSOR_SIZE","28")
+hl.env("XCURSOR_THEME","Bibata-Modern-Ice")
+hl.env("XCURSOR_SIZE","28")
 
 cursor = {
-	no_hardware_cursors = false,
-	sync_gsettings_theme = true,
+    no_hardware_cursors = false,
+    sync_gsettings_theme = true,
 }
 
 -----------------------
